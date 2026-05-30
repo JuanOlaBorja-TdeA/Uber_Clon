@@ -82,6 +82,10 @@ You've successfully run and modified your React Native App. :partying_face:
 - If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
 - If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
 
+## Backend removed
+
+The previous local `backend` folder has been removed — the app now uses Firebase for authentication and data storage. Configure Firebase by updating `android/app/google-services.json` and the iOS `GoogleService-Info.plist` as needed.
+
 # Troubleshooting
 
 If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
